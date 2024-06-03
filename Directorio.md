@@ -58,40 +58,40 @@ Clase Principal
     ApiApplication
         La clase de entrada principal de la aplicación, que contiene el método main para iniciar la aplicación Spring Boot.
 
-com.djpay.api
-├── controller
-│   ├── PeticionController
-│   ├── RolController
-│   └── UserController
-├── dto
-│   ├── PeticionDTO
-│   ├── RolDTO
-│   └── UserDTO
-├── persistence
-│   ├── model
-│   │   ├── Peticion
-│   │   ├── Rol (Enum)
-│   │   ├── Roles
-│   │   └── Users
-│   └── repository
-│       ├── PeticionRepository
-│       └── UserRepository
-├── security
-│   ├── config
-│   │   └── ...
-│   ├── controllers
-│   │   └── ...
-│   ├── jwt
-│   │   └── ...
-│   ├── model
-│   │   └── ...
-│   └── services
-│       └── ...
-├── service
-│   ├── PeticionServiceI
-│   ├── PeticionServiceImp
-│   ├── RolServiceI
-│   ├── RolServiceImp
-│   ├── UserServiceI
-│   └── UserServiceImp
-└── ApiApplication.java
+    com.djpay.api
+        controller
+            PeticionController
+            RolController
+            UserController
+        dto
+            PeticionDTO
+            RolDTO
+            UserDTO
+        persistence
+            model
+                Peticion
+                Rol (Enum)
+                Roles
+                Users
+            repository
+                PeticionRepository
+                UserRepository
+        security
+            config
+                ...
+            controllers
+                ...
+            jwt
+                ...
+            model
+                ...
+            services
+                ...
+        service
+            PeticionServiceI
+            PeticionServiceImp
+            RolServiceI
+            RolServiceImp
+            UserServiceI
+            UserServiceImp
+        ApiApplication.java
