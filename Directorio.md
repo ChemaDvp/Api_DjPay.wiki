@@ -4,7 +4,7 @@ La API de Peticiones de Canciones está organizada en una estructura de director
 Paquete Principal
 
 ## com.djpay.api
-        Contiene la clase principal de la aplicación ApiApplication.
+   Contiene la clase principal de la aplicación ApiApplication.
 
 ## Subpaquetes
 
@@ -56,4 +56,4 @@ Paquete Principal
 ### Clase Principal
 
 #### ApiApplication:
-        La clase de entrada principal de la aplicación, que contiene el método main para iniciar la aplicación Spring Boot.
+     La clase de entrada principal de la aplicación, que contiene el método main para iniciar la aplicación Spring Boot.
