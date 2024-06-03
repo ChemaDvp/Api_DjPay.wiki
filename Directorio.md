@@ -28,9 +28,9 @@ Paquete Principal
      - Roles
      - Users
 #### repository
-            Contiene los repositorios Spring Data JPA para acceder y manipular los datos en la base de datos.
-            PeticionRepository
-            UserRepository
+     Contiene los repositorios Spring Data JPA para acceder y manipular los datos en la base de datos.
+     - PeticionRepository
+     - UserRepository
 
 ### security
 #### config
