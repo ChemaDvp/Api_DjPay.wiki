@@ -1,1 +1,1 @@
-Welcome to the Api_DjPay wiki!
+Bienvenidos a la wiki de la API de Dj Pay, desarrollada en Java utilizando Spring Boot y Spring Security. Esta API permite a los usuarios enviar peticiones de canciones a DJs, quienes podrán gestionar estas solicitudes. A continuación, se detalla la funcionalidad principal de la API y su propósito.
